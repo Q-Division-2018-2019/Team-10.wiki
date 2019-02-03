@@ -20,16 +20,19 @@ There are many existing solutions in the internet and the websites visited are m
 **Fig 1.1:Industrial Colour Sorting Bot**
 
 ### 2.YouTube
-**1.** **Source**: https://youtu.be/Fv2ZdndEfW4
+**1.** **Gem Sorting Bot**
+
+ **Source**: https://youtu.be/Fv2ZdndEfW4
 
 ![](https://i.ytimg.com/an_webp/g3i51hdfLaw/mqdefault_6s.webp?du=3000&sqp=CJzw2uIF&rs=AOn4CLBmJ97KdztD2rDv2HX0JkNwSf1LfQ) 
 
-**Description**:
+**Description**: Gem sorting Bot works by the help of colour sorting technique with the use of colour senors where each gem of different colours are detected and placed into the different containers with this bot we can easily seperate different colours of gems easily where stepper motors and arduino with some other electronic components are used for more information check out here:
+https://howtomechatronics.com/projects/arduino-color-sorter-project/
 
 
+**2.** **Automatic Ball Sorting Bot**
 
-
-**2.** **Source**: https://youtu.be/w40nFiDmjnE
+ **Source**: https://youtu.be/w40nFiDmjnE
 
 ![](https://i.ytimg.com/an_webp/puNd-S1mZvg/mqdefault_6s.webp?du=3000&sqp=CMjp2uIF&rs=AOn4CLCNK0B54l_OROQnRlZE8fJK1zoEvA) 
 
@@ -42,7 +45,6 @@ There are many existing solutions in the internet and the websites visited are m
 **Author:** **Daniel Knox**
 
 ![](https://s3-ap-southeast-2.amazonaws.com/assets.allenandunwin.com/images/small/9781781317006.jpg)
-
 
 
 
