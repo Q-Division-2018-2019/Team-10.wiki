@@ -19,6 +19,7 @@ There are many existing solutions in the internet and the websites visited are m
 
 **Fig 1.1:Industrial Colour Sorting Bot**
 
+
 ### 2.YouTube:
 **1.** **Gem Sorting Bot**
 
@@ -38,7 +39,8 @@ https://howtomechatronics.com/projects/arduino-color-sorter-project/
 
 **Description:**: Automatic Ball Sorting Bot works by the help of size sorting technique where each ball or marbels of different size are detected and placed into different sections of containers with this bort we can easily seperate  different sizes of balls or marbels easily where the project uses electromagnet, a retroreflective light sensor and a Mitsubishi PLC.
 
-### 3.Journals and Books
+
+### 3.Journals and Books:
 
 **1.Home Robotics**
 
@@ -46,11 +48,13 @@ https://howtomechatronics.com/projects/arduino-color-sorter-project/
 
 ![](https://s3-ap-southeast-2.amazonaws.com/assets.allenandunwin.com/images/small/9781781317006.jpg)
 
-###  4.Internet References
+
+###  4.Internet References:
 
 some other references and websites which we referred for existing solutions in the internet are mentioned at the end
 
-### Components
+
+### Components:
 
 The components that we may require are mentioned below:
 
@@ -63,7 +67,13 @@ The components that we may require are mentioned below:
 * Capacitors
 * Servo motors
 
+
 ### Components And Working Principles:
+
+|SL.No|Electrical Components|Mechanical Components|Working Principle|Links|
+|-----|---------------------|---------------------|-----------------|-----|
+|  1  |Arduino,  TCS230 TCS3200 Colohttps://howtomechatronics.com/projects/arduino-colour-sorter-project/ur sensors|servo motors|Gravity, controlling the fall of the beads into the respective containers|
+|  2  |Arduino, Colour sensors|stepper motors|Controlling the angle at which the base turns|https://www.youtube.com/watch?v=i_jzjkulmjA|
 
 
 ### Available Prototypes:
@@ -80,6 +90,7 @@ All we need for this arduino project is one colour sensor (TCS3200) and two hobb
 
  **Fig 2. Circuit Diagram**
 
+
 ### Here’s its working principle:
 
 * Initially, the coloured skittles which are held in the charger drop into the platform attached on the top servo motor.
@@ -88,14 +99,15 @@ All we need for this arduino project is one colour sensor (TCS3200) and two hobb
 
 * After that the bottom servo motor rotates to the particular position and then the top servo motor rotates again till the skittle drops into the guide rail.
 
-### Final Prototype
+
+### Final Prototype:
 
 ![](https://user-images.githubusercontent.com/46927221/52177166-1e3ec380-27e3-11e9-8da0-af7507101c97.png)
 
 **Fig 3. The final prototype**
 
 
-### Reference Sites
+### Reference Sites:
 
 * https://www.designboom.com/technology/mit-robot-picker-sorting-02-20-2018/
 
