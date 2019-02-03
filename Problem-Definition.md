@@ -39,3 +39,27 @@ Here, O- Objective
 |3|The prototype must not be too large or too small|The dimensions must be 60×40×60 cm|
 |4|There should be a reliable power supply|It should have an AC power supply|
 |5|The sorting process should be fast|It must sort more than 10-12 beads per minute|
+
+***
+
+### Identifying the client's objective
+|Sl. No|Objectives|
+|------|----------|
+|1|The bot must sort the beads according to their colour|
+|2|It must be portable|
+|3|It must be automatic|
+|4|It must run on an AC supply|
+|5|It must be user-friendly|
+### Pair-wise comparison chart (PCC) of the objectives
+|Objectives|Sorting beads of different colour|Portable|User-friendly|Automatic|Score|
+|----------|---------------------------------|--------|-------------|---------|-----|
+|Sorting beads of different colour|****|1|1|1|3|
+|Portable|0|****|1|1|2|
+|User-friendly|0|0|****|1|1|
+|Automatic|0|0|0|****|0|
+
+Based on the Pair-wise Comparison Chart, the objectives in their decreasing order of importance:
+1. sort beads of different colour
+1. portable
+1. user-friendly
+1. automatic
