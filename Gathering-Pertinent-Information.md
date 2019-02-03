@@ -72,7 +72,7 @@ The components that we may require are mentioned below:
 
 |SL.No|Electrical Components|Mechanical Components|Working Principle|Links|
 |-----|---------------------|---------------------|-----------------|-----|
-|  1  |Arduino,  TCS230 TCS3200 Colohttps://howtomechatronics.com/projects/arduino-colour-sorter-project/ur sensors|servo motors|Gravity, controlling the fall of the beads into the respective containers|
+|  1  |Arduino,  TCS230 TCS3200 Colohttps://howtomechatronics.com/projects/arduino-colour-sorter-project/ur sensors|servo motors|Gravity, controlling the fall of the beads into the respective containers|https://howtomechatronics.com/projects/arduino-colour-sorter-project/|
 |  2  |Arduino, Colour sensors|stepper motors|Controlling the angle at which the base turns|https://www.youtube.com/watch?v=i_jzjkulmjA|
 
 
