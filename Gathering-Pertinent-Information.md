@@ -46,6 +46,44 @@ https://howtomechatronics.com/projects/arduino-color-sorter-project/
 
 ![](https://s3-ap-southeast-2.amazonaws.com/assets.allenandunwin.com/images/small/9781781317006.jpg)
 
+###  4.Internet References
+
+some other references and websites which we refered for existing solutions in the internet are mentioned below:
+
+*  www.hackster.io
+*   www.mechatronics.com
+*   www.instructables.com
+*   www.patents.justia.com
+*   www.patents.google.com
+*   www.youtube.com
+*  www.howtomechatronics.com
+*  www.engadget.com
+*  www.designboom.com
+
+### Components
+
+The components that we may require are mentioned below:
+
+* Arduino or any other micro-controller
+* Stepper motors
+* DC motors
+* Sensors
+* An adapter
+* Resistors
+* Capacitors
+* Servo motors
+
+### Available Prototypes:
+
+**1. Arduino colour sorter**
+This is a sorting bot project which sorts beads of different colours using colour sensors.
+All we need for this arduino project is one colour sensor (TCS3200) and two hobbyist servo motors, which makes this project quite simple but yet very fun to build it. In the first place, using the Solidworks 3D modelling software the design is made of the colour sorter.
+
+
+
+
+
+
 
 
 
