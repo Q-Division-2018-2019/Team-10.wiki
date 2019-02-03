@@ -9,4 +9,8 @@ The information sources for the need statement are: YouTube videos, patents, onl
 
 There are many existing solutions in the internet and the websites visited are mentioned below:
 1. Coin sorting machine
+![](https://user-images.githubusercontent.com/46923353/52173095-c3857780-27a2-11e9-8a1a-55fefa7b3b8b.png)
+This is a very simple machine with no particular mechanical or electronic components in it. The only resource we need for this machine is cardboard and it sorts coins of different sizes and stores the sorted coins in different compartments.
+
+YouTube Link: [coin sorting machine](https://www.youtube.com/watch?v=7ILHtAPY29I)
 
