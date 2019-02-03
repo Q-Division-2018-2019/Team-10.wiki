@@ -3,18 +3,26 @@
 3.	Users: Mr. Vinay Talageri
 
 ***
+## Questions asked to the client/designer's objective/functions of the machine
+***     
+Here, O- Objective 
+      C- Constraint 
+      F- Function 
+
+***
+
 |Sl.No|                Questions                           |     |Answers|
 |-----|----------------------------------------------------|-----|------|
-|1|	What are the types of objects the machine can sort?|     O|
-|2|     What should be the age group of the user?          |     O|
-|3|     What should be the power source?                   |     O|
-|4|     Should the sorting bot be portable?                |     O| 
-|5|	Should the sorting bot be automatic?               |  O   |
-|6|	How many beads must be sorted in a minute?         | C    |  
-|7|     What is the cost limit?                            | C    | 
-|8|	What should be the size of the beads?              |   C  | 
-|9|	What are the dimensions of the sorting bot?        |    C |
-|10| 	What should be the weight of the bot?              |     C|
-|11|	How should the bot store the items to be sorted?   |     F|
-|12|	Should it show the sorted colour?                  |     F|
-|13|	Should it count the number of beads sorted?        |     F|
+|1|	What are the types of objects the machine can sort?|     O|Beads of different colour|
+|2|     What should be the age group of the user?          |     O|People of all the age group|
+|3|     What should be the power source?                   |     O|AC power supply|
+|4|     Should the sorting bot be portable?                |     O|Yes, it must be light-weight| 
+|5|	Should the sorting bot be automatic?               |  O   |Yes, it should start sorting when a button is pressed|
+|6|	How many beads must be sorted in a minute?         | C    |10-12 beads must be sorted in a minute|  
+|7|     What is the cost limit?                            | C    |Below Rs.3000| 
+|8|	What should be the size of the beads?              |   C  |Diameter must be less than 4cm| 
+|9|	What are the dimensions of the sorting bot?        |    C |Approximately 60×40×60 cms |
+|10| 	What should be the weight of the bot?              |     C|Less than 5 kg|
+|11|	How should the bot store the items to be sorted?   |     F|In containers|
+|12|	Should it show the sorted colour?                  |     F|Yes, on an LCD screen| 
+|13|	Should it count the number of beads sorted?        |     F|Yes, and the number must be displayed|
