@@ -12,14 +12,14 @@ The information sources for the need statement are: YouTube videos, patents, onl
 
 There are many existing solutions in the internet and the websites visited are mentioned below:
 
-### 1.Wikipedia
+### 1.Wikipedia:
 **Source**: https://en.wikipedia.org/wiki/Colour_sorter
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Color_Sorter.jpg/220px-Color_Sorter.jpg)
 
 **Fig 1.1:Industrial Colour Sorting Bot**
 
-### 2.YouTube
+### 2.YouTube:
 **1.** **Gem Sorting Bot**
 
  **Source**: https://youtu.be/Fv2ZdndEfW4
@@ -72,6 +72,9 @@ The components that we may require are mentioned below:
 * Resistors
 * Capacitors
 * Servo motors
+
+### Components And Working Principles:
+
 
 ### Available Prototypes:
 
