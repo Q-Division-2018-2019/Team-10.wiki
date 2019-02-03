@@ -1,10 +1,13 @@
 # Pertinent Information About Sorting Bots
 
+
 ## Introduction
 
 A sorting bot is a robot or a machine which sorts items of any kind based on some criteria without human help. There is a need for sorting bots in every sector. This is mainly because sorting is a tedious process and humans are slow. So to increase the speed and efficiency of the process, robots are used.
 
 The solution to the need statement is to create a robot which has a basic intelligence of sorting things based on any criteria, and the optimal solution is to build such a robot which functions the desired way with minimal usage of money and resources.
+
+
 
 ## Information Sources
 
@@ -20,6 +23,7 @@ There are many existing solutions in the internet and the websites visited are m
 **Fig 1.1:Industrial Colour Sorting Bot**
 
 
+
 ### 2.YouTube:
 **1.** **Gem Sorting Bot**
 
@@ -31,6 +35,7 @@ There are many existing solutions in the internet and the websites visited are m
 https://howtomechatronics.com/projects/arduino-color-sorter-project/
 
 
+
 **2.** **Automatic Ball Sorting Bot**
 
  **Source**: https://youtu.be/w40nFiDmjnE
@@ -40,6 +45,7 @@ https://howtomechatronics.com/projects/arduino-color-sorter-project/
 **Description:**: Automatic Ball Sorting Bot works by the help of size sorting technique where each ball or marbels of different size are detected and placed into different sections of containers with this bort we can easily seperate  different sizes of balls or marbels easily where the project uses electromagnet, a retroreflective light sensor and a Mitsubishi PLC.
 
 
+
 ### 3.Journals and Books:
 
 **1.Home Robotics**
@@ -47,6 +53,7 @@ https://howtomechatronics.com/projects/arduino-color-sorter-project/
 **Author:** **Daniel Knox**
 
 ![](https://s3-ap-southeast-2.amazonaws.com/assets.allenandunwin.com/images/small/9781781317006.jpg)
+
 
 
 ###  4.Internet References:
@@ -72,6 +79,7 @@ some other references and websites which we referred for existing solutions in t
 * www.designboom.com
 
 
+
 ### Components:
 
 The components that we may require are mentioned below:
@@ -86,12 +94,14 @@ The components that we may require are mentioned below:
 * Servo motors
 
 
+
 ### Components And Working Principles:
 
 |SL.No|Electrical Components|Mechanical Components|Working Principle|Links|
 |-----|---------------------|---------------------|-----------------|-----|
 |  1  |Arduino,  TCS230 TCS3200 Colohttps://howtomechatronics.com/projects/arduino-colour-sorter-project/ur sensors|servo motors|Gravity, controlling the fall of the beads into the respective containers|https://howtomechatronics.com/projects/arduino-colour-sorter-project/|
 |  2  |Arduino, Colour sensors|stepper motors|Controlling the angle at which the base turns|https://www.youtube.com/watch?v=i_jzjkulmjA|
+
 
 
 ### Available Prototypes:
@@ -109,6 +119,7 @@ All we need for this arduino project is one colour sensor (TCS3200) and two hobb
  **Fig 2. Circuit Diagram**
 
 
+
 ### Here’s its working principle:
 
 * Initially, the coloured skittles which are held in the charger drop into the platform attached on the top servo motor.
@@ -116,6 +127,7 @@ All we need for this arduino project is one colour sensor (TCS3200) and two hobb
 * Then the servo motor rotates and brings the skittle to the colour sensor which detects its colour.
 
 * After that the bottom servo motor rotates to the particular position and then the top servo motor rotates again till the skittle drops into the guide rail.
+
 
 
 ### Final Prototype:
