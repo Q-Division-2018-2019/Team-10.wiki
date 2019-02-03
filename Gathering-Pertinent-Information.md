@@ -97,6 +97,24 @@ All we need for this arduino project is one colour sensor (TCS3200) and two hobb
 
 ### Final Prototype
 
+![](https://user-images.githubusercontent.com/46927221/52177166-1e3ec380-27e3-11e9-8da0-af7507101c97.png)
+
+**Fig 3. The final prototype**
+
+
+### Reference Sites
+
+* https://www.designboom.com/technology/mit-robot-picker-sorting-02-20-2018/
+
+* https://howtomechatronics.com/projects/arduino-colour-sorter-project/
+
+* https://patents.google.com/patent/WO2018098667A1/en
+
+* https://patents.justia.com/patent/9981291
+
+* https://www.youtube.com/watch?v=i_jzjkulmjA
+
+* https://www.hackster.io/Nyceane/trash-and-recyclable-sorting-robot-arm-975282
 
 
 
