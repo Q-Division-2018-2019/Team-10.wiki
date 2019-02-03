@@ -63,3 +63,5 @@ Based on the Pair-wise Comparison Chart, the objectives in their decreasing orde
 1. portable
 1. user-friendly
 1. automatic
+
+***
