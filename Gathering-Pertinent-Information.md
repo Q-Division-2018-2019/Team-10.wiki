@@ -79,7 +79,9 @@ The components that we may require are mentioned below:
 This is a sorting bot project which sorts beads of different colours using colour sensors.
 All we need for this arduino project is one colour sensor (TCS3200) and two hobbyist servo motors, which makes this project quite simple but yet very fun to build it. In the first place, using the Solidworks 3D modelling software the design is made of the colour sorter.
 
+![](https://user-images.githubusercontent.com/46927221/52176214-91413d80-27d5-11e9-863c-1f18fa7c8476.jpg)
 
+**Fig.1. Design of the colour sorter**
 
 
 
