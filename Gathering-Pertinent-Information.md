@@ -48,17 +48,7 @@ https://howtomechatronics.com/projects/arduino-color-sorter-project/
 
 ###  4.Internet References
 
-some other references and websites which we refered for existing solutions in the internet are mentioned below:
-
-*  www.hackster.io
-*   www.mechatronics.com
-*   www.instructables.com
-*   www.patents.justia.com
-*   www.patents.google.com
-*   www.youtube.com
-*  www.howtomechatronics.com
-*  www.engadget.com
-*  www.designboom.com
+some other references and websites which we referred for existing solutions in the internet are mentioned at the end
 
 ### Components
 
