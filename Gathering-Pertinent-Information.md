@@ -81,16 +81,23 @@ All we need for this arduino project is one colour sensor (TCS3200) and two hobb
 
 ![](https://user-images.githubusercontent.com/46927221/52176214-91413d80-27d5-11e9-863c-1f18fa7c8476.jpg)
 
-                              **Fig.1. Design of the colour sorter**
+ **Fig 1. Design of the colour sorter**
 
 ![](https://user-images.githubusercontent.com/46927221/52176257-38be7000-27d6-11e9-9def-3bc8028aad47.png)
 
-                                      **Fig.2. Circuit Diagram**
+ **Fig 2. Circuit Diagram**
 
 ### Here’s its working principle:
+
 * Initially, the coloured skittles which are held in the charger drop into the platform attached on the top servo motor.
+
 * Then the servo motor rotates and brings the skittle to the colour sensor which detects its colour.
+
 * After that the bottom servo motor rotates to the particular position and then the top servo motor rotates again till the skittle drops into the guide rail.
+
+### Final Prototype
+
+
 
 
 
