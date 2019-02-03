@@ -36,7 +36,7 @@ https://howtomechatronics.com/projects/arduino-color-sorter-project/
 
 ![](https://i.ytimg.com/an_webp/puNd-S1mZvg/mqdefault_6s.webp?du=3000&sqp=CMjp2uIF&rs=AOn4CLCNK0B54l_OROQnRlZE8fJK1zoEvA) 
 
-**Description:**
+**Description:**: Automatic Ball Sorting Bot works by the help of size sorting technique where each ball or marbels of different size are detected and placed into different sections of containers with this bort we can easily seperate  different sizes of balls or marbels easily where the project uses electromagnet, a retroreflective light sensor and a Mitsubishi PLC.
 
 ### 3.Journals and Books
 
