@@ -8,3 +8,5 @@ The solution to the need statement is to create a robot which has a basic intell
 The information sources for the need statement are: YouTube videos, patents, online sites and there are many existing prototypes available in the internet.
 
 There are many existing solutions in the internet and the websites visited are mentioned below:
+1. Coin sorting machine
+
