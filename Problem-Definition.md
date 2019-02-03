@@ -75,13 +75,13 @@ Design a portable sorting bot to sort beads of different colours which is automa
 ### 1.3 Identify constraints
 
 1. It must weigh less than 5kg.
-1. The maximum dimensions must be 60cm*40cm*60cm.
+1. The maximum dimensions must be 60cm x 40cm x 60cm.
 1. It should sort at least 4 colours.
 1. The diameter of the beads must be less than 4cm
 
 problem definition version 1.2
 
-Design a portable sorting bot to sort beads of different colours which is automatic and user-friendly.This bot must run on AC supply.The bot must weigh less than 5kg and the maximum dimensions it can have is 60cm*40cm*60cm.The bot must sort at least 4 colours and the size of the bead must be less than 4cm.
+Design a portable sorting bot to sort beads of different colours which is automatic and user-friendly.This bot must run on AC supply.The bot must weigh less than 5kg and the maximum dimensions it can have is 60cm x 40cm x 60cm.The bot must sort at least 4 colours and the size of the bead must be less than 4cm.
 
 ***
 ### 1.3 Establish functions
