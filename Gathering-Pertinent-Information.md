@@ -13,10 +13,40 @@ The information sources for the need statement are: YouTube videos, patents, onl
 There are many existing solutions in the internet and the websites visited are mentioned below:
 
 ### 1.Wikipedia
-Source:https://en.wikipedia.org/wiki/Colour_sorter
+**Source**: https://en.wikipedia.org/wiki/Colour_sorter
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Color_Sorter.jpg/220px-Color_Sorter.jpg)
 
-Fig 1.1:Industrial Colour Sorting Bot
+**Fig 1.1:Industrial Colour Sorting Bot**
+
+### 2.YouTube
+**1.** **Source**: https://youtu.be/Fv2ZdndEfW4
+
+![](https://i.ytimg.com/an_webp/g3i51hdfLaw/mqdefault_6s.webp?du=3000&sqp=CJzw2uIF&rs=AOn4CLBmJ97KdztD2rDv2HX0JkNwSf1LfQ) 
+
+**Description**:
+
+
+
+
+**2.** **Source**: https://youtu.be/w40nFiDmjnE
+
+![](https://i.ytimg.com/an_webp/puNd-S1mZvg/mqdefault_6s.webp?du=3000&sqp=CMjp2uIF&rs=AOn4CLCNK0B54l_OROQnRlZE8fJK1zoEvA) 
+
+**Description:**
+
+### 3.Journals and Books
+
+**1.Home Robotics**
+
+**Author:** **Daniel Knox**
+
+![](https://s3-ap-southeast-2.amazonaws.com/assets.allenandunwin.com/images/small/9781781317006.jpg)
+
+
+
+
+
+
 
 
