@@ -26,3 +26,16 @@ Here, O- Objective
 |11|	How should the bot store the items to be sorted?   |     F|In containers|
 |12|	Should it show the sorted colour?                  |     F|Yes, on an LCD screen| 
 |13|	Should it count the number of beads sorted?        |     F|Yes, and the number must be displayed|
+
+***
+
+## Information obtained through basic survey and customer interaction
+
+***
+|Sl.No|Observation and from Lit. Survey|Requirements|
+|-----|--------------------------------|------------|
+|1|Based on the available models, the sorting bot must be portable and easy to carry/move|The weight of the bot must be less than 5 kg|
+|2|People of all the age groups must be able to use the bot|The working mechanism must be simple|
+|3|The prototype must not be too large or too small|The dimensions must be 60×40×60 cm|
+|4|There should be a reliable power supply|It should have an AC power supply|
+|5|The sorting process should be fast|It must sort more than 10-12 beads per minute|
