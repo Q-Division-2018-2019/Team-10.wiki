@@ -120,6 +120,20 @@ All we need for this arduino project is one colour sensor (TCS3200) and two hobb
 **2.** **Automatic Ball Sorting Bot**
 Automatic Ball Sorting Bot works by the help of size sorting technique where each ball or marbels of different size are detected and placed into different sections of containers with this bort we can easily seperate  different sizes of balls or marbels easily where the project uses electromagnet, a retroreflective light sensor and a Mitsubishi PLC.
 
+![](https://user-images.githubusercontent.com/46927221/52189608-84692c00-285f-11e9-8e3b-1828b356a065.png)
+
+**2.Design Of Automatic Ball Sorting Bot**
+
+
+### Here’s its working principle:
+
+This is how the machine accomplishes the target:
+* Splitting between ball diameters is the first task achieved by a funnel in the bottom of the first rail.ping-pongs continues straight,marbles go down the shute onto other rail.
+
+* every rail guides the corresponding balls to a binary gate-the same kind of mechanism used by physical binary calculator (search Youtube for "Binary calculator matthias wandel").
+
+* this gate insures only one ball goes into every socket on the final carriage before exiting the machine.
+* timing is achieved via an Arduino controlling a servo which holds a full water bottle from pulling the carriage out of the machine.There is a microswitch on the first rail which the light ping-pong ball haven't got enough mass to press it but the heavy ping-pong does have the amount of mass (light weighs 2 grams,heavy 33 grams). Once the microswitch pressed,the amount of time waited before the servo retracts the copper pin from the knot on the string connecting the carriage and the water bottle is determined by the position of a potentiometer- the Arduino converts the relative voltage drop on the potentiometer to a range of 5 to 15 seconds and after that time,activates the servo.
 
 
 
