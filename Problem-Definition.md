@@ -27,6 +27,7 @@ Here, O- Objective
 |12|	Should it count the number of beads sorted?        |Yes, and the number must be displayed|F|
 |13|    Should it indicate the completion of the sorting process?|Yes|F|
 |14|    Do you want it to show the final tabulation of the sorted colours?|Yes, it should show the number of beads in each container of different colours|F| 
+|15|    Do you want the machine to show error if the diameter of the bead is more than 4 cm?|Yes, it should show an error message on the display|F|
 ***
 
 ## Information obtained through basic survey and customer interaction
