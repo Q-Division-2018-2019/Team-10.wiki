@@ -25,22 +25,21 @@ There are many existing solutions in the internet and the websites visited are m
 
 
 ### 2.YouTube:
-**1.** **Gem Sorting Bot**
+**1.** **Cube Sorting Bot**
 
- **Source**: https://youtu.be/Fv2ZdndEfW4
+ **Source**: https://www.youtube.com/watch?v=yv3tO82haj4
 
-![](https://i.ytimg.com/an_webp/g3i51hdfLaw/mqdefault_6s.webp?du=3000&sqp=CJzw2uIF&rs=AOn4CLBmJ97KdztD2rDv2HX0JkNwSf1LfQ) 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWrqIOqh5DSynA45KvDA2lOoLriAMxM9xM9Fc62SA3kE2Z51RO) 
 
-**Description**: Gem sorting Bot works by the help of colour sorting technique with the use of colour senors where each gem of different colours are detected and placed into the different containers with this bot we can easily seperate different colours of gems easily where stepper motors and arduino with some other electronic components are used for more information check out here:
-https://howtomechatronics.com/projects/arduino-color-sorter-project/
-
+**Description**: Cube sorting Bot works by the help of colour sorting technique with the use of colour senors where each cubes of different colours are detected and placed into the different containers with this bot we can easily seperate different colours of Cubes easily where stepper motors and arduino and They have used The EV3 Core Set to make this robot and it basically uses a colour sensor which scans a colour and recognises it and organises it and with some other electronic components are used for more information check out here:
+For more instructions and the program about the bot check out here - http://ev3inspire.weebly.com/
 
 
 **2.** **Automatic Ball Sorting Bot**
 
- **Source**: https://youtu.be/w40nFiDmjnE
+ **Source**: https://www.youtube.com/watch?v=g-Q3o6UMN28
 
-![](https://i.ytimg.com/an_webp/puNd-S1mZvg/mqdefault_6s.webp?du=3000&sqp=CMjp2uIF&rs=AOn4CLCNK0B54l_OROQnRlZE8fJK1zoEvA) 
+![](https://i.ytimg.com/vi/g-Q3o6UMN28/hqdefault.jpg)
 
 **Description:**: Automatic Ball Sorting Bot works by the help of size sorting technique where each ball or marbels of different size are detected and placed into different sections of containers with this bort we can easily seperate  different sizes of balls or marbels easily where the project uses electromagnet, a retroreflective light sensor and a Mitsubishi PLC.
 
