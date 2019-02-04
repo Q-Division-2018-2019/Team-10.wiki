@@ -35,7 +35,7 @@ Here, O- Objective
 |Sl.No|Observation and from Lit. Survey|Requirements|
 |-----|--------------------------------|------------|
 |1|Based on the available models, the sorting bot must be portable and easy to carry/move|The weight of the bot must be less than 5 kg|
-|2|People of all the age groups must be able to use the bot||
+|2|People of all the age groups must be able to use the bot|It must be easy to operate|
 |3|The prototype must not be too large or too small|The dimensions must be 60×40×60 cm|
 |4|There should be a reliable power supply|It should have an AC power supply|
 |5|The sorting process should be fast|It must sort more than 10-12 beads per minute|
