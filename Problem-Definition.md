@@ -91,6 +91,7 @@ Design a portable sorting bot to sort beads of different colours which is automa
 1. Indication of process completion 
 1. Displaying the items of each colour
 1. Showing an error message if the size of the bead is more
+
 **Problem definition version 1.3**
 
 Design a portable sorting bot to sort beads of different colours which is automatic and user-friendly.The bot must weigh less than 5kg and the maximum dimensions it can have is 60cm x 40cm x 60cm.It must sort at least 4 colours, the diameter of the bead must be less than 4cm and the capacity of the main container should be less than 30 beads. The bot must display the number and colour of the sorted item and should indicate the completion of the process. It must also display the number of beads in each containers and it must show an error message if the diameter of the bead is more than 4 cm.
