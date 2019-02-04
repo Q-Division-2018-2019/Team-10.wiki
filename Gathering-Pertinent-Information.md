@@ -100,7 +100,7 @@ All we need for this arduino project is one colour sensor (TCS3200) and two hobb
 
 
 
-### Here’s its working principle:
+### Mechanism its working principle:
 
 * Initially, the coloured skittles which are held in the charger drop into the platform attached on the top servo motor.
 
