@@ -117,6 +117,12 @@ All we need for this arduino project is one colour sensor (TCS3200) and two hobb
 **Fig 3. The final prototype**
 
 
+**2.** **Automatic Ball Sorting Bot**
+Automatic Ball Sorting Bot works by the help of size sorting technique where each ball or marbels of different size are detected and placed into different sections of containers with this bort we can easily seperate  different sizes of balls or marbels easily where the project uses electromagnet, a retroreflective light sensor and a Mitsubishi PLC.
+
+
+
+
 ### Reference Sites:
 
 * https://www.designboom.com/technology/mit-robot-picker-sorting-02-20-2018/
