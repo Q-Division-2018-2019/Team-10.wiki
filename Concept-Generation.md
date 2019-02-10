@@ -7,7 +7,7 @@ Design a portable sorting bot to sort beads of different colours which is automa
 |2|Instructions|Displaying details|
 |3|Beads|Sorted Beads|
 
-### Black Box
+## Black Box
 ![](https://user-images.githubusercontent.com/46923353/52533680-5acb6b80-2d5d-11e9-8347-def72debaff8.png)
 
 ***
