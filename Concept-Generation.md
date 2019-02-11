@@ -18,7 +18,7 @@ Design a portable sorting bot to sort beads of different colours which is automa
 
 |Function|Mean1|Mean2|Mean3|Mean4|
 |--------|-----|-----|-----|-----|
-|Sorting|Colour Sensor|Robotic Arm|Gravity|Convey Belt|
+|Sorting|Colour Sensor|Robotic Arm|Gravity|Conveyer Belt|
 |Counting|IR Sensor|Weight Analysis|Space Analysis|        |
 |Indication|Blue Light|Buzzer|Display|Voice|
 |Storing|Container|Lanes|Pipes|        |
