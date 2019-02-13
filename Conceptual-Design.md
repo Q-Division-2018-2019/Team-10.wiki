@@ -17,7 +17,7 @@ Design a portable sorting bot to sort beads of different colours which is automa
 ***
 
 ## Glass Box
-![](https://user-images.githubusercontent.com/46923353/52557860-adb52980-2e16-11e9-98c4-0fa6fc70c81b.png)
+![](https://user-images.githubusercontent.com/46923353/52681721-e3ffbf80-2f62-11e9-96f8-a877eb64c413.png)
 
 ***
 
@@ -30,4 +30,16 @@ Design a portable sorting bot to sort beads of different colours which is automa
 |Indication|Blue Light|Buzzer|Display|Voice|
 |Storing|Container|Lanes|Pipes|        |
 |Error Notification|Red Light|Beep Sound|Message On Screen|Printed Slip|
-## 
+
+
+***
+
+## Conceptual design
+### Design 1
+![](https://user-images.githubusercontent.com/46923353/52681415-b5351980-2f61-11e9-886f-612db3a4ae97.jpg)
+### Design 2
+![](https://user-images.githubusercontent.com/46923353/52681417-b5cdb000-2f61-11e9-96e4-21480ff71fe0.jpg)
+### Design 3
+![](https://user-images.githubusercontent.com/46923353/52681418-b6664680-2f61-11e9-9497-7374f9f5b024.jpg)
+### Design 4
+![](https://user-images.githubusercontent.com/46923353/52681612-6fc51c00-2f62-11e9-89ac-fa043487dcb0.jpg)
