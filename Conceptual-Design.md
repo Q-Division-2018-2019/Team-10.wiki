@@ -12,8 +12,7 @@ Design a portable sorting bot to sort beads of different colours which is automa
 
 *** 
 ## Functional Tree
-![](https://user-images.githubusercontent.com/46923353/52557894-d0dfd900-2e16-11e9-899f-073a0ea6c255.png)
-
+![](https://user-images.githubusercontent.com/46934862/52683658-8458e280-2f69-11e9-9a64-810fdb5db7d3.png)
 ***
 
 ## Glass Box
