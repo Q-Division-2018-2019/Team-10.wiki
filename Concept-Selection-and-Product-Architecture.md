@@ -28,7 +28,7 @@ PUGH Chart:
 |Total||-18|-13|Datum|22|
 
 ***
-++Justification for PUGH Chart:
+Justification for PUGH Chart:
 
 |Design Idea No|Objective|Score given|Justification|
 |--------------|---------|-----------|-------------|
