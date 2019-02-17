@@ -28,13 +28,44 @@ PUGH Chart:
 |Total||-18|-13|Datum|22|
 
 ***
-Justification for PUGH Chart:
+++Justification for PUGH Chart:
 
 |Design Idea No|Objective|Score given|Justification|
 |--------------|---------|-----------|-------------|
+|1|sorting|-|due to conveyer belt some sorting issue may occur| 
+| |portable|-|bigger in size |
+| |user-friendly|0|as friendly as datum|
+| |automatic|+|does not require much manual help| 
+| |cost|-|due to big size cost is higher than datum| 
 
-The best concept selected is Design 4.
+***
+|Design Idea No|Objective|Score given|Justification|
+|--------------|---------|-----------|-------------|
+|2|sorting|0|perfection in sorting is same as datum| 
+| |portable|+|due to small size and motor helps to move in many direction|
+| |user-friendly|0|as friendly as datum|
+| |automatic|-|it requires manual help in arranging beads so it can pick them| 
+| |cost|--|it requires more number of motors compared to datum  | 
 
+***
+|Design Idea No|Objective|Score given|Justification|
+|--------------|---------|-----------|-------------|
+|3|sorting|datum|| 
+| |portable|datum||
+| |user-friendly|datum||
+| |automatic|datum|| 
+| |cost|datum|| 
+
+***
+|Design Idea No|Objective|Score given|Justification|
+|--------------|---------|-----------|-------------|
+|4|sorting|+|works on rotation mechanism and has separate value for functioning| 
+| |portable|0|not much bigger in size|
+| |user-friendly|+|since it requires user just to place beads|
+| |automatic|+|does not require any manual support except placing beads| 
+| |cost|0|small size and not much components are required| 
+
+***
 ***
 
 Identified Sub System list:
