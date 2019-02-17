@@ -1,4 +1,4 @@
-Below are the identified and prioritized objectives
+## Below are the identified and prioritized objectives
 1.	Sort beads of different colours
 2.	Portable
 3.	User-friendly
@@ -14,7 +14,7 @@ Below are the identified and prioritized objectives
 |Cost|7|
 
 ***
-PUGH Chart:
+## PUGH Chart
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
@@ -28,7 +28,7 @@ PUGH Chart:
 |Total||-18|-13|Datum|22|
 
 ***
-Justification for PUGH Chart:
+## Justification for PUGH Chart
 
 |Design Idea No|Objective|Score given|Justification|
 |--------------|---------|-----------|-------------|
@@ -66,9 +66,11 @@ Justification for PUGH Chart:
 | |cost|0|small size and not much components are required| 
 
 ***
+## Component Chart
+![](https://user-images.githubusercontent.com/46923353/52917960-19b3f800-3317-11e9-8992-85fd3e5620a7.png)
 ***
 
-Identified Sub System list:
+## Identified Sub System list
 
 |Sl. No|Sub System name|
 |------|---------------|
