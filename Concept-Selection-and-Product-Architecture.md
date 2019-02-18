@@ -79,6 +79,9 @@
 |3|Dispensing Unit|
 |4|Information Unit|
 
+***
+## Sub-System Interactions
+
 ![](https://user-images.githubusercontent.com/46934862/52924843-84cfef80-3354-11e9-8557-201b96a36b9b.png)
 
 ![](https://user-images.githubusercontent.com/46934862/52924854-8f8a8480-3354-11e9-8d39-b00a03abe670.png)
