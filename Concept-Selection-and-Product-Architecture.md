@@ -79,5 +79,10 @@
 |3|Dispensing Unit|
 |4|Information Unit|
 
+![](https://user-images.githubusercontent.com/46934862/52924843-84cfef80-3354-11e9-8557-201b96a36b9b.png)
 
-![]((https://user-images.githubusercontent.com/46934862/52924843-84cfef80-3354-11e9-8557-201b96a36b9b.png))
+![](https://user-images.githubusercontent.com/46934862/52924854-8f8a8480-3354-11e9-8d39-b00a03abe670.png)
+
+![](https://user-images.githubusercontent.com/46934862/52924865-97e2bf80-3354-11e9-90f0-6804dabbee75.png)
+
+![](https://user-images.githubusercontent.com/46934862/52924872-9f09cd80-3354-11e9-96c0-6f9fc8472b38.png)
