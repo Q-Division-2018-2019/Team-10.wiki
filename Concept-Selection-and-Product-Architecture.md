@@ -67,7 +67,7 @@
 
 the best design selected is design 4
 ***
-## Component Chart
+## Component hierarchy
 ![](https://user-images.githubusercontent.com/46923353/52917960-19b3f800-3317-11e9-8992-85fd3e5620a7.png)
 ***
 
@@ -83,10 +83,13 @@ the best design selected is design 4
 ***
 ## Sub-System Interactions
 
-![](https://user-images.githubusercontent.com/46934862/52924843-84cfef80-3354-11e9-8557-201b96a36b9b.png)
+![]((https://user-images.githubusercontent.com/46934862/52929359-18f88180-336a-11e9-87a6-18a00fdeb7b0.png))
 
-![](https://user-images.githubusercontent.com/46934862/52924854-8f8a8480-3354-11e9-8d39-b00a03abe670.png)
 
-![](https://user-images.githubusercontent.com/46934862/52924865-97e2bf80-3354-11e9-90f0-6804dabbee75.png)
+![]((https://user-images.githubusercontent.com/46934862/52929372-26ae0700-336a-11e9-9ecc-e74672c4c6ae.png))
 
-![](https://user-images.githubusercontent.com/46934862/52924872-9f09cd80-3354-11e9-96c0-6f9fc8472b38.png)
+
+![]((https://user-images.githubusercontent.com/46934862/52929377-2ca3e800-336a-11e9-90bb-0700df58c67f.png))
+
+
+![]((https://user-images.githubusercontent.com/46934862/52929380-31689c00-336a-11e9-9533-eb01414d3149.png))
