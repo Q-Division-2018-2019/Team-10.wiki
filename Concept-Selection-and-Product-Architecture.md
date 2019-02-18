@@ -65,6 +65,7 @@
 | |automatic|+|does not require any manual support except placing beads| 
 | |cost|0|small size and not much components are required| 
 
+the best design selected is design 4
 ***
 ## Component Chart
 ![](https://user-images.githubusercontent.com/46923353/52917960-19b3f800-3317-11e9-8992-85fd3e5620a7.png)
