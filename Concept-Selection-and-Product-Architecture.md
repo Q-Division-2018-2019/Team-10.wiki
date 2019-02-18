@@ -78,3 +78,6 @@
 |2|Sorting Unit|
 |3|Dispensing Unit|
 |4|Information Unit|
+
+
+![]((https://user-images.githubusercontent.com/46934862/52924843-84cfef80-3354-11e9-8557-201b96a36b9b.png))
