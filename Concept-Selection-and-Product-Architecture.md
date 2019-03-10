@@ -84,8 +84,4 @@ the best design selected is design 4
 ## Sub-System Interactions
 ![](https://user-images.githubusercontent.com/46934862/54087516-87cd6700-4379-11e9-9db3-52ec8c8f5628.png))
 
-![]((https://user-images.githubusercontent.com/46934862/54087544-e85ca400-4379-11e9-9f46-8eba6f31c998.png))
-
-![]((https://user-images.githubusercontent.com/46934862/54087572-3376b700-437a-11e9-85cd-131f4da88a86.png))
-
-![]((https://user-images.githubusercontent.com/46934862/54087588-50ab8580-437a-11e9-834e-ee56537a1038.png))
+![]((https://user-images.githubusercontent.com/46934862/54087627-a41dd380-437a-11e9-93fb-64b793e41cc0.png))
